@@ -3,7 +3,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=28&text=We%20in%20전&textBg=false&animation=twinkling&reversal=true&fontAlign=50&desc=위인전에%20들어가다&descSize=20&descAlignY=19)
 <br/>
 
-# 📢 Instruction
+# 📢 Introduction
 
 ### We in 전은 AI를 활용한 과거 인물과 현재를 잇는 역사 학습 서비스입니다.
 
@@ -318,8 +318,8 @@ DevOps<br>
 </a>
 </td>
 <td width="100" align="center">
-<a href="https://github.com/jaehyun--0103">
-<img src="https://img.shields.io/badge/jaehyun0103-white?style=for-the-badge&logo=github&logoColor=black"/></br>
+<a href="https://github.com/jaehyun-0103">
+<img src="https://img.shields.io/badge/jaehyun--0103-white?style=for-the-badge&logo=github&logoColor=black"/></br>
 </a>
 </td>
 <td width="100" align="center">
