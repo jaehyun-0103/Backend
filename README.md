@@ -14,13 +14,14 @@
 [Medium](https://medium.com/@louisgood0625/63019f934da4)
 
 > **📌 저장소 안내 (Fork)**
-> 팀 원본 저장소(`2024-Summer-Bootcamp-team-C/Backend`)에서 포크한 백엔드 저장소입니다.
+> 팀 원본 저장소(`2024-Summer-Bootcamp-team-C/Backend`)에서 포크한 백엔드 저장소입니다. (개발 기간: `2024.06.25 ~ 2024.08.02`, 7인 팀)
 >
 > **본인 담당 영역 (`조재현` · Backend / DevOps)**
-> - 퀴즈 API 및 학습 통계 대시보드 API 설계·구현
-> - Redis 캐싱 및 인물 조회수 집계 스케줄러 구현
-> - AWS S3 미디어 URL 처리 및 연동
-> - Prometheus · Grafana · cAdvisor · Node Exporter 기반 모니터링 구성
+> - 초기 Django 프로젝트·데이터 모델 세팅 및 상위 `Docker` 저장소(Git Submodule 통합 Compose) 구성
+> - 사용자·인물별 퍼즐 진행도(`puzzle_cnt`) 기반 퀴즈 API 구현 및 Swagger(`drf-yasg`) 명세 작성
+> - `APScheduler`(1,000초 주기) 기반 대시보드 통계 사전 집계·Redis JSON 캐싱 및 초기 1회 캐시 선적재
+> - 대화창 진입 시 Redis `INCR` 접속 수 누적 및 주기적 DB 일괄 동기화 배치 구현
+> - AWS S3 미디어 URL 직렬화 및 `django-prometheus`·Prometheus·Grafana(프로비저닝)·cAdvisor·Node Exporter 모니터링 연동
 
 <br/>
 
