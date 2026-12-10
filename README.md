@@ -12,6 +12,16 @@
 ### 직접 대화해 알아보세요! 여러분은 재밌게 역사 지식을 습득할 수 있습니다!
 
 [Medium](https://medium.com/@louisgood0625/63019f934da4)
+
+> **📌 저장소 안내 (Fork)**
+> 팀 원본 저장소(`2024-Summer-Bootcamp-team-C/Backend`)에서 포크한 백엔드 저장소입니다.
+>
+> **본인 담당 영역 (`조재현` · Backend / DevOps)**
+> - 퀴즈 API 및 학습 통계 대시보드 API 설계·구현
+> - Redis 캐싱 및 인물 조회수 집계 스케줄러 구현
+> - AWS S3 미디어 URL 처리 및 연동
+> - Prometheus · Grafana · cAdvisor · Node Exporter 기반 모니터링 구성
+
 <br/>
 
 # 📖 DEMO
@@ -142,9 +152,7 @@
 
 ### Grafana & Prometheus
 
-**Django** |
-:-----:
-<img src = "https://raw.githubusercontent.com/jaehyun-0103/Backend/develop/.github/ISSUE_TEMPLATE/assets/image/monitoring.png" width=90%>|<img src = "모니터링" width=100% >
+<img src = "https://raw.githubusercontent.com/jaehyun-0103/Backend/develop/.github/ISSUE_TEMPLATE/assets/image/monitoring.png" width=90%>
 
 <br/>
 
@@ -309,7 +317,7 @@ DevOps<br>
 </a>
 </td>
 <td width="100" align="center">
-<a href="https://github.com/jaehyun-0103">
+<a href="https://github.com/jaehyun--0103">
 <img src="https://img.shields.io/badge/jaehyun0103-white?style=for-the-badge&logo=github&logoColor=black"/></br>
 </a>
 </td>
@@ -318,7 +326,7 @@ DevOps<br>
 <img src="https://img.shields.io/badge/pgc0419-white?style=for-the-badge&logo=github&logoColor=black"/></br>
 </a>
 </td>
-<td width="100" align="yunseo0000">
+<td width="100" align="center">
 <a href="https://github.com/yunseo0000">
 <img src="https://img.shields.io/badge/yunseo0000-white?style=for-the-badge&logo=github&logoColor=black"/></br>
 </a>
