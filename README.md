@@ -16,7 +16,7 @@
 > **📌 저장소 안내 (Fork)**
 > 팀 원본 저장소(`2024-Summer-Bootcamp-team-C/Backend`)에서 포크한 백엔드 저장소입니다. (개발 기간: `2024.06.25 ~ 2024.08.02`, 7인 팀)
 >
-> **본인 담당 영역 (`조재현` · Backend / DevOps)**
+> **본인 담당 영역 (`조재현`·백엔드 팀장 / Backend·DevOps)**
 > - 초기 Django 프로젝트·데이터 모델 세팅 및 상위 `Docker` 저장소(Git Submodule 통합 Compose) 구성
 > - 사용자·인물별 퍼즐 진행도(`puzzle_cnt`) 기반 퀴즈 API 구현 및 Swagger(`drf-yasg`) 명세 작성
 > - `APScheduler`(1,000초 주기) 기반 대시보드 통계 사전 집계·Redis JSON 캐싱 및 초기 1회 캐시 선적재
